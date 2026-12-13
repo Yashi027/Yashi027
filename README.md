@@ -126,7 +126,11 @@ An AI-powered career coaching application built using a multi-agent architecture
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yashi027&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Graph"/>
+<img
+    src="https://gitshine.com/graph?username=Yashi027&theme=tokyo-night&hide_border=true"
+    width="100%"
+    alt="GitHub Contribution Graph"
+  />
 </p>
 
 ---
