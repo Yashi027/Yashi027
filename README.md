@@ -1,10 +1,18 @@
 # Hi 👋, I'm Yashi Bansal
 
-<h3 align="center">Full-Stack Developer | B.Tech CSE Student | Exploring GenAI\</h3>
+<h3 align="center">Full-Stack Developer | B.Tech CSE Student | Exploring GenAI</h3>
 
-<p align="center">   <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;MERN+Stack+Enthusiast;Exploring+RAG+%26+Agentic+AI;Building+Projects+that+Solve+Real+Problems](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=21\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Full+Stack+Developer;MERN+Stack+Enthusiast;Exploring+RAG+%26+Agentic+AI;Building+Projects+that+Solve+Real+Problems)" alt="Typing SVG" /> </p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;MERN+Stack+Enthusiast;Exploring+RAG+%26+Agentic+AI;Building+Projects+that+Solve+Real+Problems" alt="Typing SVG" />
+</p>
 
-<p align="center">   <a href="[https://github.com/Yashi027](https://github.com/Yashi027)">     <img src="[https://komarev.com/ghpvc/?username=Yashi027&label=Profile%20Views&color=blueviolet&style=flat](https://komarev.com/ghpvc/?username=Yashi027\&label=Profile%20Views\&color=blueviolet\&style=flat)" alt="Profile views"/>   </a>   <img src="[https://img.shields.io/badge/Focus-Full%20Stack%20Development-blue](https://img.shields.io/badge/Focus-Full%20Stack%20Development-blue)" />   <img src="[https://img.shields.io/badge/Currently-Learning%20GenAI-purple](https://img.shields.io/badge/Currently-Learning%20GenAI-purple)" /> </p>
+<p align="center">
+  <a href="https://github.com/Yashi027">
+    <img src="https://komarev.com/ghpvc/?username=Yashi027&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile views"/>
+  </a>
+  <img src="https://img.shields.io/badge/Focus-Full%20Stack%20Development-blue" alt="Focus"/>
+  <img src="https://img.shields.io/badge/Currently-Learning%20GenAI-purple" alt="Learning GenAI"/>
+</p>
 
 ---
 
@@ -24,20 +32,26 @@
 
 ### Programming Languages
 
-<p align="left">   <img src="[https://skillicons.dev/icons?i=java,cpp,python,js,ts](https://skillicons.dev/icons?i=java,cpp,python,js,ts)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,cpp,python,js,ts" alt="Programming Languages"/>
+</p>
 
 ### Frontend Development
 
-<p align="left">   <img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind)" /> </p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" alt="Frontend"/>
+</p>
 
 ### Backend Development & Database
 
-<p align="left">   <img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql)" /> </p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" alt="Backend and Database"/>
+</p>
 
 ### Cloud, DevOps & Tools
 
 <p align="left">
-&#x20; <img src="[https://skillicons.dev/icons?i=aws,docker,git,github,postman,vscode,vercel](https://skillicons.dev/icons?i=aws,docker,git,github,postman,vscode,vercel)" />
+  <img src="https://skillicons.dev/icons?i=aws,docker,git,github,postman,vscode,vercel" alt="Tools"/>
 </p>
 
 ---
@@ -82,7 +96,7 @@ An AI-powered career coaching application built using a multi-agent architecture
 
 **Tech:** Python, Streamlit, Gemini API, Multi-Agent Architecture, Shared Memory, Conversation Memory.
 
-🔗 [View Repository](https://github.com/Yashi027/AI_Career_Coach)
+[View Repository](https://github.com/Yashi027/AI_Career_Coach)
 
 ---
 
@@ -98,20 +112,36 @@ An AI-powered career coaching application built using a multi-agent architecture
 
 ## 📊 GitHub Statistics
 
-<p align="center">   <img height="180em" src="[https://github-readme-stats.vercel.app/api?username=Yashi027&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Yashi027\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />   <img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Yashi027&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Yashi027\&layout=compact\&theme=tokyonight\&hide_border=true)" /> </p>
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Yashi027&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yashi027&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+</p>
 
-<p align="center">   <img src="[https://streak-stats.demolab.com?user=Yashi027&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Yashi027\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/> </p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Yashi027&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</p>
 
 ---
 
 ## 📈 Contribution Activity
 
-<p align="center">   <img src="[https://github-readme-activity-graph.vercel.app/graph?username=Yashi027&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Yashi027\&theme=tokyo-night\&hide_border=true)" width="100%" alt="Contribution Graph"/> </p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yashi027&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Graph"/>
+</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-<p align="center">   <a href="[https://www.linkedin.com/in/yashi-bansal-66aa09332/](https://www.linkedin.com/in/yashi-bansal-66aa09332/)">     <img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />   </a>   <a href="[https://github.com/Yashi027](https://github.com/Yashi027)">     <img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" />   </a> </p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/yashi-bansal-66aa09332/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/Yashi027">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+</p>
 
-<p align="center">   <b>✨ Building. Learning. Improving. One commit at a time! ✨</b> </p>
+<p align="center">
+  <b>✨ Building. Learning. Improving. One commit at a time! ✨</b>
+</p>
